@@ -208,7 +208,7 @@
     {
       "name": "major-strikes-per-year",
       "title": "Major US strikes fell from 470 a year in 1952 to 5 in 2009; in 2023-2025 there were about 30 a year",
-      "description": "Work stoppages involving 1,000 or more workers that began each year, 1947 to 2025. In the 1950s there were about 350 a year; in the 2010s about 15. 2023 had 33, the most since 2000.",
+      "description": "Work stoppages involving 1,000 or more workers that began each year since 1947. In the 1950s there were about 350 a year; in the 2010s about 15. 2023 had 33, the most since 2000.",
       "resourceName": "major-strikes-annual",
       "specType": "plot",
       "spec": {
