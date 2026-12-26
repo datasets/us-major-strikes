@@ -3,7 +3,7 @@ In 1952, 470 major strikes and lockouts began in the United States. In 2009 ther
 ## What stands out
 
 - **From hundreds a year to a handful.** Major stoppages averaged about 350 a year in the 1950s and still 290 in the 1970s. They fell from 187 in 1980 to 96 in 1982 and 44 in 1990, and averaged 15 a year in the 2010s; the low was 5, in 2009.
-- **A partial comeback in 2023-2025.** 33 major stoppages began in 2023, 31 in 2024 and 30 in 2025, about double the 2010s average. 2023 had 16.7 million days idle, the most since 2000, with the actors' strike (160,000 workers), Kaiser Permanente (76,000), Los Angeles schools (65,000) and the car makers (50,000).
+- **A partial comeback in 2023-2025.** 33 major stoppages began in 2023, 31 in 2024 and 30 in 2025, about double the 2010s average. 2023 had 16.7 million days idle, the most since 2000, with the actors' strike (160,000 workers), Kaiser Permanente (76,000), Los Angeles schools (65,000) and the car makers (50,000). By other measures the comeback is weaker: more workers were involved in 2018 (485,000) than in any of these years, and days idle were back down to 2 million in 2025.
 - **Still far below the past.** 459,000 workers were involved in stoppages that began in 2023; in 1952 it was 2.7 million.
 
 ## Data
